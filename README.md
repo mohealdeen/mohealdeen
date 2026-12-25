@@ -27,6 +27,17 @@ I wanted to make the ride-booking flow easier to follow in Arabic. The prototype
 
 [Explore the prototype and screenshots](https://github.com/mohealdeen/taxigo/blob/63c93445bf09f5ed7ce9948ec1c955e9d06b8a64/docs/passenger-preview/README.md)
 
+### Catalog Studio — Catalogue & website builder
+
+A browser-based tool for small businesses that need a product catalogue, restaurant menu or a simple website without rebuilding each design from scratch.
+
+- Six Arabic-first templates for restaurants, cafés, shops, real estate and professional services.
+- Editable products, photos, prices, categories and branding; live responsive preview and separate local drafts.
+- CSV import, standalone HTML export, print-to-PDF and QR generation for existing public URLs.
+- All six templates and separate project storage were tested in the browser. The current version is a local-first prototype; accounts, payments and automatic publishing are not active.
+
+**Version 4.0 · Source repository private for review.**
+
 ### Commercial mobile and web project
 
 I work on a customer-facing application and an administration platform for a food products business. My focus is the catalogue, customer experience and the connection between customer and staff workflows.
