@@ -30,14 +30,24 @@ I wanted to make the ride-booking flow easier to follow in Arabic. The passenger
 
 ### Catalog Studio — Catalogue & website builder
 
-A browser-based tool for small businesses that need a product catalogue, restaurant menu or a simple website without rebuilding each design from scratch.
+An Arabic-first visual design platform for small businesses that need product catalogues, menus and websites.
 
-- Six Arabic-first templates for restaurants, cafés, shops, real estate and professional services.
-- Editable products, photos, prices, categories and branding; live responsive preview and separate local drafts.
-- CSV import, JSON backup, standalone HTML export, print-to-PDF and QR generation for existing public URLs.
-- All six templates and separate project storage were tested in the browser. The current version is a local-first prototype; accounts, payments and automatic publishing are not active.
+- Twelve website and catalogue templates, a free-form visual editor with pages, layers, text, images and shapes.
+- Desktop and mobile previews, direct multipage PDF export, cloud project save and publish/unpublish workflows.
+- The private V4 prototype passed 12 local integration checks with synthetic data. Browser checks covered editing, undo/redo, save/reopen and PDF export.
+- Account acceptance in the hosted environment is still pending; paid plans do not process payments.
 
-**Version 4.0 · Source repository private for review.**
+**Platform V4 · Source repository private for review.**
+
+### Riwaq 4 — Engineering office management
+
+A standalone Node.js and SQLite prototype for organizing engineering-office projects and collaboration.
+
+- Separate owner, engineer and client access, with invited accounts and project-scoped permissions.
+- Project progress, file management and local data persistence, backup/restore and DXF preview.
+- Eight automated tests passed; followed by Windows browser checks of account activation, access roles, project saving and logout with fictional data.
+
+**Standalone prototype · Hosting, external email, DWG/Revit conversion and AI integration are not configured. Source repository private.**
 
 ### Commercial mobile and web project
 
